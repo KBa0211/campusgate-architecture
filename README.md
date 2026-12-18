@@ -96,3 +96,4 @@ Sentry error tracking is marked as planned and remains disconnected until PII ma
 - Batyrkhan Kosherbay: Business Analysis (requirements, guest rules, compliance, R4)
 - Diyar Kushekov: QA / Security (scanner security, network checks, control C1)
 - Ainara Askhatova: Frontend (student, scanner, and admin interfaces, R1)
+Test PR for G1 gate verification.
